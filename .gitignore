@@ -1,0 +1,17 @@
+# Compiled output
+build/
+bin/
+dist/
+
+# NetBeans private settings
+nbproject/private/
+
+# Database credentials (copy db.properties.example to src/db.properties)
+src/db.properties
+
+# Machine-specific scripts
+reset-mysql-password.ps1
+
+# OS files
+Thumbs.db
+.DS_Store

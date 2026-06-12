@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Health Monitoring System",
+            "request": "launch",
+            "mainClass": "finalproject2.FinalProject2",
+            "projectName": "FinalProject2"
+        }
+    ]
+}
